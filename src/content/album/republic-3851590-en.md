@@ -38,7 +38,7 @@ relatedAlbums:
   artist: Eddie Redmayne
   slug: decca-6512398
 tags:
-- 'SIX: The Musical'
+- 'SIX The Musical'
 - Broadway Musical
 - Toby Marlow
 - Lucy Moss

@@ -33,6 +33,12 @@ upcomingConcerts:
     location: "US tour"
     event: "Leslie Odom Jr. Christmas tour (November–December 2026)"
 relatedAlbums:
+  - title: "The Lion King (Original Broadway Cast)"
+    artist: "The Lion King Original Broadway Cast"
+    slug: "disney-60802"
+  - title: "The King and I (1996 Revival)"
+    artist: "Donna Murphy / Lou Diamond Phillips"
+    slug: "varese-5763"
   - title: "The Lost Boys (Original Broadway Cast): A Rock Elegy from Vampire Town"
     artist: "The Lost Boys Original Broadway Cast (Shoshana Bean / Ali Louis Bourzgui)"
     slug: "atlantic-075679574145"

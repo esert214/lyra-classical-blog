@@ -40,6 +40,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: "飾演安灼拉的 Ramin Karimloo 於 2025 年 9 月在台北流行音樂中心策劃並主演《重聚 The Reunion》音樂劇明星演唱會。Lea Salonga 1995 年與台灣歌手王傑合唱聯合國五十周年紀念專輯歌曲〈讓你的生命裡有我〉，由飛碟唱片在台發行。其他主要演出者目前無來台紀錄。"
 relatedAlbums:
+  - title: "《悲慘世界》1985 倫敦原卡司錄音"
+    artist: "1985 倫敦原卡司"
+    slug: "firstnight-encore1"
   - title: "The Phantom of the Opera at the Royal Albert Hall (25th Anniversary)"
     artist: "Andrew Lloyd Webber"
     slug: "universal-61121260"

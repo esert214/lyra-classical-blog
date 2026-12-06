@@ -33,6 +33,9 @@ upcomingConcerts:
     location: "America"
     event: "Hadestown stage-adaptation film release"
 relatedAlbums:
+  - title: "The Lion King (Original Broadway Cast)"
+    artist: "The Lion King Original Broadway Cast"
+    slug: "disney-60802"
   - title: "The Lost Boys (Original Broadway Cast): Bourzgui from Orpheus to Vampire"
     artist: "The Lost Boys Original Broadway Cast (Shoshana Bean / Ali Louis Bourzgui)"
     slug: "atlantic-075679574145"

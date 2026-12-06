@@ -30,6 +30,9 @@ upcomingConcerts:
     location: "Worldwide"
     event: "專輯 Rubicon RCD1224 全球發行（本篇文章為發行前瞻）"
 relatedAlbums:
+  - title: "蕭提的艾爾加第一、二號交響曲"
+    artist: "Sir Georg Solti／倫敦愛樂"
+    slug: "decca-443856"
   - title: "薇兒德·弗朗演奏艾爾加小提琴協奏曲"
     artist: "Vilde Frang / Robin Ticciati / DSO Berlin"
     slug: "warner-2173240942"

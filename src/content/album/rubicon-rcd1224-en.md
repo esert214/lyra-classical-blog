@@ -30,6 +30,9 @@ upcomingConcerts:
     location: "Worldwide"
     event: "Worldwide release of Rubicon RCD1224 (this article is a pre-release preview)"
 relatedAlbums:
+  - title: "Solti: Elgar Symphonies Nos. 1 & 2"
+    artist: "Sir Georg Solti / London Philharmonic Orchestra"
+    slug: "decca-443856"
   - title: "Vilde Frang Plays Elgar's Violin Concerto"
     artist: "Vilde Frang / Robin Ticciati / DSO Berlin"
     slug: "warner-2173240942"

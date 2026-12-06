@@ -20,6 +20,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: "Pianist Pierre-Laurent Aimard performed in recital at the Taipei National Concert Hall on October 12, 2025, celebrating Kurtág's upcoming centenary with selected pieces from Játékok."
 relatedAlbums:
+  - title: "Emerson: The Prussian Quartets"
+    artist: "Emerson String Quartet"
+    slug: "sony-88697935982"
   - title: "Jean Rondeau: Louis Couperin The Complete Works"
     artist: "Jean Rondeau"
     slug: "erato-5021732752734"

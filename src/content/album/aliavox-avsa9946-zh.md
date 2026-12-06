@@ -24,6 +24,12 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: 古樂大師薩瓦爾曾數度率團訪台於台北國家音樂廳與衛武營演出，在台灣古樂與發燒古典樂界享有崇高神級地位。
 relatedAlbums:
+- title: "卡拉揚 1963《合唱》交響曲"
+  artist: "Herbert von Karajan／柏林愛樂"
+  slug: "dg-447401"
+- title: "卡拉揚 1963《命運》"
+  artist: "Herbert von Karajan／柏林愛樂"
+  slug: "dg-138804"
 - title: 安東尼尼與芭托莉《韓德爾：朱利奧·凱撒》
   artist: Giovanni Antonini / Il Giardino Armonico
   slug: decca-4851284

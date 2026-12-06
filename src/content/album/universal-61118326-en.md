@@ -40,6 +40,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: "Ramin Karimloo (Enjolras) made his Taiwan debut in September 2025, curating and starring in The Reunion musical star concert at Taipei Music Center. Lea Salonga recorded a duet with Taiwanese pop star Dave Wang (王傑) titled 'How Wonderful We Are' for the 1995 United Nations 50th Anniversary album, released in Taiwan by UFO Records. Other principal cast members have not performed in Taiwan."
 relatedAlbums:
+  - title: "Les Misérables: 1985 Original London Cast"
+    artist: "1985 Original London Cast"
+    slug: "firstnight-encore1"
   - title: "The Phantom of the Opera at the Royal Albert Hall (25th Anniversary)"
     artist: "Andrew Lloyd Webber"
     slug: "universal-61121260"

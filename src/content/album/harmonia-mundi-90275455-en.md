@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "Conductor Raphaël Pichon and the Pygmalion ensemble have no documented performances in Taiwan, primarily active on European tours."
 relatedAlbums:
+  - title: "Gould: Well-Tempered Clavier, Book I"
+    artist: "Glenn Gould"
+    slug: "sony-sm2k52600"
   - title: "Handel's Italians: The Castrati Behind the London Oratorios (same label, period style)"
     artist: "Carlo Vistoli / Emmanuelle Haïm / Le Concert d'Astrée"
     slug: "harmonia-mundi-902795"
