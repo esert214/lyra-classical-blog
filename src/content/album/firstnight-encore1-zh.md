@@ -38,6 +38,9 @@ upcomingConcerts:
     location: "（歷史錄音，無現場演出）"
     event: "1985 年 10–11 月倫敦 CTS Studios 錄音"
 relatedAlbums:
+  - title: "《歌舞線上》1975 原卡司錄音"
+    artist: "1975 百老匯原卡司"
+    slug: "sony-sk65282"
   - title: "《悲慘世界》25 周年紀念演唱會（O2 體育館）"
     artist: "Alfie Boe／Lea Salonga 等"
     slug: "universal-61118326"

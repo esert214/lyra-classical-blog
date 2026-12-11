@@ -33,6 +33,9 @@ upcomingConcerts:
     location: "美國巡演"
     event: "Leslie Odom Jr. 聖誕巡演（2026 年 11–12 月）"
 relatedAlbums:
+  - title: "《歌舞線上》1975 原卡司錄音"
+    artist: "1975 百老匯原卡司"
+    slug: "sony-sk65282"
   - title: "《獅子王》百老匯原卡司錄音"
     artist: "The Lion King Original Broadway Cast"
     slug: "disney-60802"

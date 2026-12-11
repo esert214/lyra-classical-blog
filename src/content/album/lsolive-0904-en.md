@@ -32,6 +32,9 @@ upcomingConcerts:
     location: "Japan (Kyoto / Tokyo / Osaka)"
     event: "LSO Japan tour (Kyoto, Suntory Hall Tokyo, Osaka)"
 relatedAlbums:
+  - title: "Sibelius's Seventh (Segerstam)"
+    artist: "Leif Segerstam / Danish National Radio Symphony Orchestra"
+    slug: "chandos-chan9055"
   - title: "Puccini Heroines: Radvanovsky's Arias"
     artist: "Sondra Radvanovsky / Antonio Pappano"
     slug: "pentatone-5187491"

@@ -33,6 +33,9 @@ upcomingConcerts:
     location: "US tour"
     event: "Leslie Odom Jr. Christmas tour (November–December 2026)"
 relatedAlbums:
+  - title: "A Chorus Line (1975 Original Cast)"
+    artist: "1975 Original Broadway Cast"
+    slug: "sony-sk65282"
   - title: "The Lion King (Original Broadway Cast)"
     artist: "The Lion King Original Broadway Cast"
     slug: "disney-60802"

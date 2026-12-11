@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: "葛濟夫曾率馬林斯基歌劇暨芭蕾舞劇院四度造訪台灣：2002 年首訪台北、2014 年台南與台北、2016 年 10 月演出華格納《萊茵的黃金》、2019 年 7 月演出全本《天鵝湖》。"
 relatedAlbums:
+  - title: "索基耶夫《列寧格勒》交響曲"
+    artist: "Tugan Sokhiev／NHK 交響樂團"
+    slug: "exton-ovcl00910"
   - title: "克勞斯 1953 拜羅伊特《指環》"
     artist: "Clemens Krauss／拜羅伊特節慶管弦樂團"
     slug: "orfeo-c809113"

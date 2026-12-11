@@ -25,6 +25,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: 哥德堡交響樂團與指揮家魯瓦利的西貝流士錄音在台灣北歐樂迷圈享有極高美譽，其獨特澄澈的北歐音色廣受推崇。
 relatedAlbums:
+- title: "西貝流士第七號交響曲（塞格斯坦）"
+  artist: "Leif Segerstam／丹麥國家廣播交響"
+  slug: "chandos-chan9055"
 - title: 麥凱萊與奧斯陸愛樂馬勒第五
   artist: Klaus Mäkelä / Oslo Philharmonic
   slug: decca-4853946

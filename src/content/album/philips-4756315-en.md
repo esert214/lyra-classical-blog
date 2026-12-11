@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: "Gergiev has toured Taiwan four times with the Mariinsky Theatre: first visit to Taipei in 2002, Tainan & Taipei in 2014, Wagner's Das Rheingold in Oct 2016, and a full Swan Lake in Jul 2019."
 relatedAlbums:
+  - title: "Sokhiev's Shostakovich Seventh 'Leningrad'"
+    artist: "Tugan Sokhiev / NHK Symphony Orchestra"
+    slug: "exton-ovcl00910"
   - title: "Krauss's 1953 Bayreuth Ring"
     artist: "Clemens Krauss / Bayreuth Festival Orchestra"
     slug: "orfeo-c809113"
