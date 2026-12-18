@@ -30,6 +30,9 @@ upcomingConcerts:
     location: "台北國家音樂廳"
     event: "BRSO 亞洲巡演台北場（與小提琴家 Isabelle Faust）"
 relatedAlbums:
+  - title: "馬捷爾《馬勒第八》"
+    artist: "Lorin Maazel／維也納愛樂"
+    slug: "sony-s2k45754"
   - title: "楊納傑克《耶奴發》"
     artist: "倫敦交響樂團 / Simon Rattle"
     slug: "lsolive-0897"

@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "蕭提生前未曾來台演出。他的指揮重心在歐美，率芝加哥交響樂團的遠東巡演僅日本兩次（1977、1986），未包含台灣。"
 relatedAlbums:
+  - title: "蕭提 1961《阿依達》"
+    artist: "Leontyne Price／Solti／羅馬歌劇院"
+    slug: "decca-4174162"
   - title: "湯瑪斯·鮑爾斯《艾爾加》：在艾比路一號錄音室等了半輩子"
     artist: "Thomas Bowes／Sinfonia Arcadiana"
     slug: "rubicon-rcd1224"

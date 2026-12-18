@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "Horowitz never performed in Taiwan. His touring was confined to Europe, the Americas, and Japan (including Tokyo after his 1986 return to Moscow); he stopped performing publicly after 1987."
 relatedAlbums:
+  - title: "Ashkenazy: Rachmaninoff Piano Concertos Nos. 2 & 3"
+    artist: "Vladimir Ashkenazy / Kondrashin / Fistoulari"
+    slug: "decca-4663752"
   - title: "Chopin Preludes: Lisiecki's Twenty-Four Moments"
     artist: "Jan Lisiecki"
     slug: "dg-4866018"

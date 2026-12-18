@@ -28,6 +28,9 @@ hasPerformedInTaiwan: true
 taiwanVisitDetail: Esa-Pekka Salonen’s Taiwan tour with the Philharmonia Orchestra
   was hailed as a historic highlight of the National Concert Hall season.
 relatedAlbums:
+- title: "Boulez's The Rite of Spring"
+  artist: "Pierre Boulez / Cleveland Orchestra"
+  slug: "sony-88765469222"
 - title: 'Klaus Mäkelä — Stravinsky: The Rite of Spring & The Firebird'
   artist: Klaus Mäkelä / Orchestre de Paris
   slug: decca-4853946

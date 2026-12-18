@@ -32,6 +32,9 @@ upcomingConcerts:
     location: "Japan（Kyoto / Tokyo / Osaka）"
     event: "LSO 日本巡演（京都、東京 Suntory Hall、大阪）"
 relatedAlbums:
+  - title: "布列茲《春之祭》"
+    artist: "Pierre Boulez／Cleveland Orchestra"
+    slug: "sony-88765469222"
   - title: "西貝流士第七號交響曲（塞格斯坦）"
     artist: "Leif Segerstam／丹麥國家廣播交響"
     slug: "chandos-chan9055"

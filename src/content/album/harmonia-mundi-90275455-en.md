@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "Conductor Raphaël Pichon and the Pygmalion ensemble have no documented performances in Taiwan, primarily active on European tours."
 relatedAlbums:
+  - title: "Richter's 1958 St Matthew Passion"
+    artist: "Karl Richter / Münchener Bach-Chor"
+    slug: "archiv-439338"
   - title: "Gould: Well-Tempered Clavier, Book I"
     artist: "Glenn Gould"
     slug: "sony-sm2k52600"

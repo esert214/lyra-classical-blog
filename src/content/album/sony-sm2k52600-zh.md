@@ -20,6 +20,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "顧爾德終身未曾來台，甚至從未踏足亞洲。他一生音樂會不足兩百場，加拿大境外不到四十場，出國演出僅限歐洲（1957、1959）與蘇聯（1957）。"
 relatedAlbums:
+  - title: "李希特 1958《馬太受難曲》"
+    artist: "Karl Richter／慕尼黑巴哈合唱團與管弦樂團"
+    slug: "archiv-439338"
   - title: "顧爾德 1981《郭德堡變奏曲》"
     artist: "Glenn Gould（顧爾德）"
     slug: "sony-im37779"

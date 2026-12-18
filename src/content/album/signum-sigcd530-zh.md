@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: 沙隆尼曾率領英國愛樂管弦樂團來台於台北國家音樂廳演出，引起轟動。
 relatedAlbums:
+- title: "布列茲《春之祭》"
+  artist: "Pierre Boulez／Cleveland Orchestra"
+  slug: "sony-88765469222"
 - title: 麥凱萊《春之祭、火鳥》
   artist: Klaus Mäkelä / Orchestre de Paris
   slug: decca-4853946

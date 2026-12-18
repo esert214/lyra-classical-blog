@@ -32,6 +32,9 @@ upcomingConcerts:
     location: "Japan (Kyoto / Tokyo / Osaka)"
     event: "LSO Japan tour (Kyoto, Suntory Hall Tokyo, Osaka)"
 relatedAlbums:
+  - title: "Boulez's The Rite of Spring"
+    artist: "Pierre Boulez / Cleveland Orchestra"
+    slug: "sony-88765469222"
   - title: "Sibelius's Seventh (Segerstam)"
     artist: "Leif Segerstam / Danish National Radio Symphony Orchestra"
     slug: "chandos-chan9055"

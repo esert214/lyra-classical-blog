@@ -27,6 +27,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: 拉赫曼尼諾夫第二號交響曲是台灣各大交響樂團（NSO、TSO、高市交）最常上演且最受愛樂觀眾狂熱歡迎的俄羅斯交響名作之一。
 relatedAlbums:
+- title: "Ashkenazy: Rachmaninoff Piano Concertos Nos. 2 & 3"
+  artist: "Vladimir Ashkenazy / Kondrashin / Fistoulari"
+  slug: "decca-4663752"
 - title: 馬洛費耶夫《被遺忘的旋律》
   artist: Alexander Malofeev
   slug: sony-196873141008

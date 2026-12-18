@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "霍洛維茲終身未曾來台演出。他的演出足跡集中在歐美與日本（1986 年重返莫斯科後亦赴東京），1987 年後不再公開演奏。"
 relatedAlbums:
+  - title: "阿胥肯納吉：拉赫曼尼諾夫鋼琴協奏曲第 2、3 號"
+    artist: "Vladimir Ashkenazy／Kondrashin／Fistoulari"
+    slug: "decca-4663752"
   - title: "蕭邦《前奏曲》：利謝茨基的二十四個瞬間"
     artist: "Jan Lisiecki"
     slug: "dg-4866018"

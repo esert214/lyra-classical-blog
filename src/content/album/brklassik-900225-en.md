@@ -30,6 +30,9 @@ upcomingConcerts:
     location: "Taipei National Concert Hall, Taiwan"
     event: "BRSO Asia Tour Taipei (with violinist Isabelle Faust)"
 relatedAlbums:
+  - title: "Maazel's Mahler 8 (Vienna Philharmonic)"
+    artist: "Lorin Maazel / Wiener Philharmoniker"
+    slug: "sony-s2k45754"
   - title: "Janáček: Jenůfa"
     artist: "London Symphony Orchestra / Simon Rattle"
     slug: "lsolive-0897"

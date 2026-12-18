@@ -20,6 +20,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "Gould never visited Taiwan and never set foot in Asia. He gave fewer than two hundred concerts in his life, under forty outside Canada, and his only overseas tours were Europe (1957, 1959) and the Soviet Union (1957)."
 relatedAlbums:
+  - title: "Richter's 1958 St Matthew Passion"
+    artist: "Karl Richter / Münchener Bach-Chor"
+    slug: "archiv-439338"
   - title: "Gould's 1981 Goldberg Variations"
     artist: "Glenn Gould"
     slug: "sony-im37779"

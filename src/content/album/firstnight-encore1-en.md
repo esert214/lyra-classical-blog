@@ -38,6 +38,9 @@ upcomingConcerts:
     location: "Historical recording, no live performance"
     event: "Recorded October–November 1985 at CTS Studios, London"
 relatedAlbums:
+  - title: "Cats: 1981 Original London Cast"
+    artist: "Elaine Paige and others"
+    slug: "polydor-8178102"
   - title: "A Chorus Line (1975 Original Cast)"
     artist: "1975 Original Broadway Cast"
     slug: "sony-sk65282"
