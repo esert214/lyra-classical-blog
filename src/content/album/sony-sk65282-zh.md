@@ -29,6 +29,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: "《歌舞線上》曾於 1999 年來台演出：3 月 2、3 日於高雄文化中心，3 月 4 至 8 日於台北國家戲劇院。此為外購／授權巡演版，非百老匯原團。"
 relatedAlbums:
+  - title: "《Burlesque: The Musical》原卡司錄音"
+    artist: "2025 西區原卡司"
+    slug: "sony-196874057063"
   - title: "《Hamilton》百老匯原卡司原聲帶"
     artist: "Lin-Manuel Miranda 等"
     slug: "atlantic-551093"

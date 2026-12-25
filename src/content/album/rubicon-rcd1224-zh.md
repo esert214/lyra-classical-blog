@@ -30,6 +30,9 @@ upcomingConcerts:
     location: "Worldwide"
     event: "專輯 Rubicon RCD1224 全球發行（本篇文章為發行前瞻）"
 relatedAlbums:
+  - title: "Sinfonia of London《英國弦樂音樂》"
+    artist: "John Wilson／Sinfonia of London"
+    slug: "chandos-chsa5392"
   - title: "蕭提的艾爾加第一、二號交響曲"
     artist: "Sir Georg Solti／倫敦愛樂"
     slug: "decca-443856"

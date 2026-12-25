@@ -30,6 +30,9 @@ upcomingConcerts:
     location: "Worldwide"
     event: "Worldwide release of Rubicon RCD1224 (this article is a pre-release preview)"
 relatedAlbums:
+  - title: "Sinfonia of London: English Music for Strings"
+    artist: "John Wilson / Sinfonia of London"
+    slug: "chandos-chsa5392"
   - title: "Solti: Elgar Symphonies Nos. 1 & 2"
     artist: "Sir Georg Solti / London Philharmonic Orchestra"
     slug: "decca-443856"

@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "指揮 Raphaël Pichon 與 Pygmalion 合奏團目前查無來台演出紀錄，主要活躍於歐洲巡演。"
 relatedAlbums:
+  - title: "Beth Taylor《The Deeps Have Music》"
+    artist: "Beth Taylor／Hamish Brown"
+    slug: "linn-ckd794"
   - title: "李希特 1958《馬太受難曲》"
     artist: "Karl Richter／慕尼黑巴哈合唱團與管弦樂團"
     slug: "archiv-439338"

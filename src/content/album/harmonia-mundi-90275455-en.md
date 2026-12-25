@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "Conductor Raphaël Pichon and the Pygmalion ensemble have no documented performances in Taiwan, primarily active on European tours."
 relatedAlbums:
+  - title: "Beth Taylor: The Deeps Have Music"
+    artist: "Beth Taylor / Hamish Brown"
+    slug: "linn-ckd794"
   - title: "Richter's 1958 St Matthew Passion"
     artist: "Karl Richter / Münchener Bach-Chor"
     slug: "archiv-439338"

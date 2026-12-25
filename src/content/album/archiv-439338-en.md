@@ -32,6 +32,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "Richter has no documented Taiwan performances; his touring centred on Japan (first visit 1969), the US, Canada, Latin America, Eastern Europe and the USSR. He was due to revisit Japan in May 1981 but died suddenly in Munich that February; Taipei's National Concert Hall only opened in 1987."
 relatedAlbums:
+  - title: "Beth Taylor: The Deeps Have Music"
+    artist: "Beth Taylor / Hamish Brown"
+    slug: "linn-ckd794"
   - title: "Bach: Mass in B minor — Pichon and Pygmalion"
     artist: "Raphaël Pichon / Ensemble Pygmalion"
     slug: "harmonia-mundi-90275455"

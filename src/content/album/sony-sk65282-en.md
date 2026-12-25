@@ -29,6 +29,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: "A Chorus Line was staged in Taiwan in 1999: 2–3 March at the Kaohsiung Cultural Center, and 4–8 March at Taipei's National Theatre. This was a licensed touring production, not the original Broadway company."
 relatedAlbums:
+  - title: "Burlesque: The Musical (Original Cast Recording)"
+    artist: "2025 West End Original Cast"
+    slug: "sony-196874057063"
   - title: "Hamilton (Original Broadway Cast Recording)"
     artist: "Lin-Manuel Miranda and the Original Broadway Cast"
     slug: "atlantic-551093"

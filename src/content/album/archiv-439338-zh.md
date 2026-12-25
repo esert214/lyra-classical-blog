@@ -32,6 +32,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "李希特查無來台演出紀錄；其巡演以日本（1969 首訪）、美國、加拿大、拉丁美洲、東歐與蘇聯為主。1981 年原定 5 月再訪日本，卻於同年 2 月在慕尼黑猝逝；台灣的國家音樂廳要到 1987 年才啟用。"
 relatedAlbums:
+  - title: "Beth Taylor《The Deeps Have Music》"
+    artist: "Beth Taylor／Hamish Brown"
+    slug: "linn-ckd794"
   - title: "巴哈《B 小調彌撒》：Pichon 與 Pygmalion"
     artist: "Raphaël Pichon／Ensemble Pygmalion"
     slug: "harmonia-mundi-90275455"

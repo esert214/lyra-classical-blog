@@ -24,6 +24,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: 古樂大師薩瓦爾曾數度率團訪台於台北國家音樂廳與衛武營演出，在台灣古樂與發燒古典樂界享有崇高神級地位。
 relatedAlbums:
+- title: "共鳴合奏團《英雄》交響曲"
+  artist: "Ensemble Resonanz／Riccardo Minasi"
+  slug: "harmonia-mundi-902417"
 - title: "卡拉揚 1963《合唱》交響曲"
   artist: "Herbert von Karajan／柏林愛樂"
   slug: "dg-447401"

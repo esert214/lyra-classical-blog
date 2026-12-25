@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "Solti never performed in Taiwan. His career centred on Europe and America, and the Chicago Symphony's Far Eastern tours went only to Japan twice (1977 and 1986), with no Taiwan dates."
 relatedAlbums:
+  - title: "Sinfonia of London: English Music for Strings"
+    artist: "John Wilson / Sinfonia of London"
+    slug: "chandos-chsa5392"
   - title: "Solti's 1961 Aida"
     artist: "Leontyne Price / Georg Solti"
     slug: "decca-4174162"

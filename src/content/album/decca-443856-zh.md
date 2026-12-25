@@ -23,6 +23,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: "蕭提生前未曾來台演出。他的指揮重心在歐美，率芝加哥交響樂團的遠東巡演僅日本兩次（1977、1986），未包含台灣。"
 relatedAlbums:
+  - title: "Sinfonia of London《英國弦樂音樂》"
+    artist: "John Wilson／Sinfonia of London"
+    slug: "chandos-chsa5392"
   - title: "蕭提 1961《阿依達》"
     artist: "Leontyne Price／Solti／羅馬歌劇院"
     slug: "decca-4174162"

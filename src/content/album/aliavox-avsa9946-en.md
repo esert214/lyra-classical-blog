@@ -24,6 +24,9 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: 古樂大師薩瓦爾曾數度率團訪台於台北國家音樂廳與衛武營演出，在台灣古樂與發燒古典樂界享有崇高神級地位。
 relatedAlbums:
+- title: "Ensemble Resonanz: Beethoven's Eroica"
+  artist: "Ensemble Resonanz / Riccardo Minasi"
+  slug: "harmonia-mundi-902417"
 - title: "Karajan's 1963 Choral Symphony"
   artist: "Herbert von Karajan / Berliner Philharmoniker"
   slug: "dg-447401"

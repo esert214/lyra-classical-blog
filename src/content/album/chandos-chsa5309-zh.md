@@ -26,6 +26,9 @@ composers:
 hasPerformedInTaiwan: false
 taiwanVisitDetail: 拉赫曼尼諾夫第二號交響曲是台灣各大交響樂團（NSO、TSO、高市交）最常上演且最受愛樂觀眾狂熱歡迎的俄羅斯交響名作之一。
 relatedAlbums:
+- title: "Sinfonia of London《英國弦樂音樂》"
+  artist: "John Wilson／Sinfonia of London"
+  slug: "chandos-chsa5392"
 - title: "阿胥肯納吉：拉赫曼尼諾夫鋼琴協奏曲第 2、3 號"
   artist: "Vladimir Ashkenazy／Kondrashin／Fistoulari"
   slug: "decca-4663752"

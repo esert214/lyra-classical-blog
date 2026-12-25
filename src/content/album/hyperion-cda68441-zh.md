@@ -21,6 +21,12 @@ composers:
 hasPerformedInTaiwan: true
 taiwanVisitDetail: 史蒂芬·賀夫（Stephen Hough）曾多次受邀訪台登台台北國家音樂廳，其細膩如織錦的觸鍵與知性優雅的詮釋風格，深受台灣樂迷由衷推崇。
 relatedAlbums:
+- title: "夏馬尤《孟德爾頌：無詞歌全集》"
+  artist: "Bertrand Chamayou（夏馬尤）"
+  slug: "warner-2756801961"
+- title: "史蒂芬·賀夫《Piano Postcards》"
+  artist: "Stephen Hough（賀夫）"
+  slug: "hyperion-cda68469"
 - title: 康托洛夫演奏布拉姆斯與舒伯特
   artist: Alexandre Kantorow
   slug: bis-2660
